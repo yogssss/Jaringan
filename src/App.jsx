@@ -112,7 +112,7 @@ export default function App() {
           <div className="flex justify-between h-16 items-center">
             <div className="flex-shrink-0 flex items-center cursor-pointer" onClick={() => navigateTo('home')}>
               <ShoppingCart className="h-8 w-8 text-indigo-600" />
-              <span className="ml-2 text-xl font-bold text-gray-900 tracking-tight">Jaringan Makmur Jaya</span>
+              <span className="ml-2 text-xl font-bold text-gray-900 tracking-tight">Aiuto Fiber Optik</span>
             </div>
 
             <div className="hidden md:flex space-x-8">
@@ -171,12 +171,12 @@ export default function App() {
         <div className="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8 text-center md:text-left flex flex-col md:flex-row justify-between items-center">
           <div className="mb-4 md:mb-0">
             <h3 className="text-lg font-bold flex items-center justify-center md:justify-start">
-              <ShoppingCart className="h-5 w-5 mr-2" /> Jaringan Makmur Jaya
+              <ShoppingCart className="h-5 w-5 mr-2" /> Aiuto Fiber Optik
             </h3>
             <p className="text-gray-400 text-sm mt-1">Gaya masa kini, belanja tanpa henti.</p>
           </div>
           <div className="text-sm text-gray-400">
-            &copy; {new Date().getFullYear()} Jaringan Makmur Jaya. Seluruh hak cipta dilindungi.
+            &copy; {new Date().getFullYear()} Aiuto Fiber Optik. Seluruh hak cipta dilindungi.
           </div>
         </div>
       </footer>
@@ -216,7 +216,7 @@ function LandingPage({ navigateTo, productsData }) {
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-3xl font-bold text-gray-900 mb-6">Siapa Kami?</h2>
           <p className="text-gray-600 text-lg leading-relaxed">
-            Jaringan Makmur Jaya hadir untuk kamu yang dinamis dan aktif. Berdiri sejak tahun 2021, kami mengurasi berbagai produk dari kategori <i>Fiber Optik</i> hingga aksesoris ringan dengan mengutamakan kualitas serta harga yang bersahabat. Kami percaya bahwa ketahanan dan stabilitas sangat penting untuk jaringan Anda, dan belanja online haruslah menyenangkan serta bebas hambatan.
+            Aiuto Fiber Optik hadir untuk kamu yang dinamis dan aktif. Berdiri sejak tahun 2021, kami mengurasi berbagai produk dari kategori <i>Fiber Optik</i> hingga aksesoris ringan dengan mengutamakan kualitas serta harga yang bersahabat. Kami percaya bahwa ketahanan dan stabilitas sangat penting untuk jaringan Anda, dan belanja online haruslah menyenangkan serta bebas hambatan.
           </p>
         </div>
       </section>
@@ -497,7 +497,7 @@ function ContactPage() {
               <div className="ml-4">
                 <h3 className="text-lg font-medium text-gray-900">Alamat Kantor Pusat</h3>
                 <p className="mt-1 text-gray-600">
-                  Gedung Jaringan Makmur Jaya Lt. 3<br />
+                  Gedung Aiuto Fiber Optik Lt. 3<br />
                   Jl. Pahlawan Seribu No. 45<br />
                   BSD City, Tangerang, Banten 15322<br />
                   Indonesia
