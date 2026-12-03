@@ -522,8 +522,8 @@ function ContactPage() {
               </div>
               <div className="ml-4">
                 <h3 className="text-lg font-medium text-gray-900">Email</h3>
-                <p className="mt-1 text-gray-600">jaringanmakmurjaya@gmail.com</p>
-                <p className="mt-1 text-gray-600">jaringanmakmurjaya@gmail.com</p>
+                <p className="mt-1 text-gray-600">aiuto.fiber.optik@gmail.com</p>
+                <p className="mt-1 text-gray-600">aiuto.fiber.optik@gmail.com</p>
               </div>
             </div>
           </div>
