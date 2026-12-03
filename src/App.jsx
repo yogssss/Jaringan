@@ -279,7 +279,7 @@ function LandingPage({ navigateTo, productsData }) {
                 <Mail className="h-8 w-8" />
               </div>
               <h3 className="font-bold text-gray-900 mb-2">Email</h3>
-              <p className="text-gray-600">jaringanmakmurjaya@gmail.com</p>
+              <p className="text-gray-600">aiuto.fiber.optik@gmail.com</p>
             </div>
             <div className="flex flex-col items-center p-6 rounded-2xl bg-gray-50 hover:bg-indigo-50 transition-colors cursor-pointer" onClick={() => navigateTo('contact')}>
               <div className="bg-indigo-100 p-4 rounded-full mb-4 text-indigo-600">
